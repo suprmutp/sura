@@ -1,0 +1,106 @@
+import Footer from "@/components/Footer";
+import Button from "@/components/Button";
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-brand-50 text-stone-800">
+      {/* Navbar */}
+      <nav className="sticky top-0 z-10 border-b border-brand-100 bg-white/90 backdrop-blur">
+        <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
+          <span className="text-xl font-bold text-brand-900">Brew Corner</span>
+          <div className="hidden gap-6 text-sm font-medium sm:flex">
+            <a href="#menu" className="hover:text-brand-700">เมนู</a>
+            <a href="#contact" className="hover:text-brand-700">ติดต่อ</a>
+          </div>
+        </div>
+      </nav>
+
+      {/* Hero */}
+      <header className="mx-auto max-w-5xl px-4 py-16 text-center sm:py-24">
+        <h1 className="text-4xl font-bold tracking-tight sm:text-6xl">
+          กาแฟหอม ๆ เริ่มต้นวันดี ๆ
+        </h1>
+        <p className="mx-auto mt-4 max-w-xl text-lg text-stone-600">
+          Brew Corner ร้านกาแฟสมมติสำหรับฝึกทำเว็บ
+        </p>
+        <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          {/* ปุ่ม "ดูเมนู" ใน Hero */}
+<Button>ดูเมนู</Button>
+{/* ปุ่มในการ์ดทุกใบ */}
+<Button>สั่งเลย</Button>
+        </div>
+      </header>
+
+      {/* Menu */}
+      <main id="menu" className="mx-auto max-w-5xl px-4 pb-16">
+        <h2 className="mb-6 text-2xl font-bold">เมนูแนะนำ</h2>
+        {/* TODO A2: แก้ div นี้ให้เป็น 1 / 2 / 3 คอลัมน์ตามขนาดจอ */}
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {/* การ์ดใบที่ 1 (ตัวอย่าง) */}
+          <div className="rounded-xl border border-brand-100 bg-white p-5 shadow-sm">
+            <h3 className="text-lg font-semibold">Espresso</h3>
+            <p className="mt-1 text-sm text-stone-600">เข้มข้น หอมกลิ่นคั่ว</p>
+            <div className="mt-4 flex items-center justify-between">
+              <span className="font-bold text-brand-900">60 บาท</span>
+              <Button className="rounded-full bg-brand-700 px-5 py-2 font-medium text-white transition-colors hover:bg-brand-800">
+                สั่งเลย
+              </Button>
+            </div>
+          </div>
+          <div className="rounded-xl border border-brand-100 bg-white p-5 shadow-sm">
+            <h3 className="text-lg font-semibold">water</h3>
+            <p className="mt-1 text-sm text-stone-600">เข้มข้น หอมกลิ่นคั่ว</p>
+            <div className="mt-4 flex items-center justify-between">
+              <span className="font-bold text-brand-900">60 บาท</span>
+              <Button className="rounded-full bg-brand-700 px-5 py-2 font-medium text-white transition-colors hover:bg-brand-800">
+                สั่งเลย
+              </Button>
+            </div>
+          </div>
+          <div className="rounded-xl border border-brand-100 bg-white p-5 shadow-sm">
+            <h3 className="text-lg font-semibold">water^2</h3>
+            <p className="mt-1 text-sm text-stone-600">เข้มข้น หอมกลิ่นคั่ว</p>
+            <div className="mt-4 flex items-center justify-between">
+              <span className="font-bold text-brand-900">60 บาท</span>
+              <Button className="rounded-full bg-brand-700 px-5 py-2 font-medium text-white transition-colors hover:bg-brand-800">
+                สั่งเลย
+              </Button>
+            </div>
+          </div>
+          <div className="rounded-xl border border-brand-100 bg-white p-5 shadow-sm">
+            <h3 className="text-lg font-semibold">water^3</h3>
+            <p className="mt-1 text-sm text-stone-600">เข้มข้น หอมกลิ่นคั่ว</p>
+            <div className="mt-4 flex items-center justify-between">
+              <span className="font-bold text-brand-900">60 บาท</span>
+              <Button className="rounded-full bg-brand-700 px-5 py-2 font-medium text-white transition-colors hover:bg-brand-800">
+                สั่งเลย
+              </Button>
+            </div>
+          </div>
+          <div className="rounded-xl border border-brand-100 bg-white p-5 shadow-sm">
+            <h3 className="text-lg font-semibold">water^4</h3>
+            <p className="mt-1 text-sm text-stone-600">เข้มข้น หอมกลิ่นคั่ว</p>
+            <div className="mt-4 flex items-center justify-between">
+              <span className="font-bold text-brand-900">60 บาท</span>
+              <Button className="rounded-full bg-brand-700 px-5 py-2 font-medium text-white transition-colors hover:bg-brand-800">
+                สั่งเลย
+              </Button>
+            </div>
+          </div>
+          <div className="rounded-xl border border-brand-100 bg-white p-5 shadow-sm">
+            <h3 className="text-lg font-semibold">water^5</h3>
+            <p className="mt-1 text-sm text-stone-600">เข้มข้น หอมกลิ่นคั่ว</p>
+            <div className="mt-4 flex items-center justify-between">
+              <span className="font-bold text-brand-900">60 บาท</span>
+              <Button className="rounded-full bg-brand-700 px-5 py-2 font-medium text-white transition-colors hover:bg-brand-800">
+                สั่งเลย
+              </Button>
+            </div>
+          </div>
+          {/* TODO A3: เพิ่มการ์ดใบที่ 2–6 */}
+        </div>
+      </main>
+      {/* TODO A4: เพิ่ม footer */}
+      <Footer owner="me"/>
+    </div>
+  );
+}
